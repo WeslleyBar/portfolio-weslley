@@ -1,0 +1,16 @@
+{
+  "name": "weslley-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio de Weslley Cosmo Barbosa, desenvolvedor full stack e professor de tecnologia.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
