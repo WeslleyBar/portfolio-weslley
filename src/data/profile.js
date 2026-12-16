@@ -13,7 +13,7 @@ export const profile = {
   headlineStack: ["React", "JavaScript", "Python", "C#", "APIs REST", "Git", "Docker"],
   summary: [
     "Sou desenvolvedor full stack e professor de tecnologia, mestre em Educação Básica e licenciado em Computação, com especialização em Desenvolvimento Web Full Stack pela Web Academy (UFAM/ICOMP).",
-    "Atuo no desenvolvimento front-end do projeto Reserva+ Plus e trabalho com React, JavaScript, Python, C#, APIs REST, testes, Docker e Git.",
+    "Atuo no desenvolvimento front-end do projeto Reserva+ e trabalho com React, JavaScript, Python, C#, APIs REST, testes, Docker e Git.",
     "Na docência, leciono no SENAC e no CETAM, e já lecionei no IFAM, com turmas de programação, banco de dados, redes, informática e Inteligência Artificial. Busco oportunidades como desenvolvedor ou como docente de tecnologia.",
   ],
   traits: [
@@ -32,7 +32,7 @@ export const profile = {
 export const stats = [
   { value: "Full Stack", label: "Especialização pela Web Academy (UFAM/ICOMP)" },
   { value: "Mestre", label: "em Educação Básica" },
-  { value: "2", label: "lojas em Next.js publicadas no Vercel" },
+  { value: "3", label: "aplicações web publicadas no Vercel" },
 ];
 
 export const skills = [
@@ -45,6 +45,15 @@ export const skills = [
 ];
 
 export const projects = [
+  {
+    title: "Reserva+",
+    tag: "Front-end · Em produção",
+    description:
+      "Aplicação web de organização financeira para pessoa física e MEI, com cadastro, login e controle de finanças e parcelas. Atuo na camada front-end: criação de telas e componentes, manutenção da interface e trabalho em equipe com versionamento no GitHub.",
+    stack: ["HTML5", "CSS3", "JavaScript", "Componentes web", "Git / GitHub"],
+    live: "https://hands-on-t7-05-reserva-plus-neon.vercel.app",
+    featured: true,
+  },
   {
     title: "WA Loja",
     tag: "Full Stack · Next.js",
@@ -64,13 +73,6 @@ export const projects = [
     live: "https://wa-loja-testes.vercel.app",
     repo: "https://github.com/WeslleyBar/wa-loja-tests-tp2",
     featured: true,
-  },
-  {
-    title: "Reserva+ Plus",
-    tag: "Front-end",
-    description:
-      "Aplicação web em que atuo na camada front-end: criação de telas e componentes, manutenção da interface e trabalho em equipe com fluxo de versionamento no GitHub.",
-    stack: ["HTML5", "CSS3", "JavaScript", "Componentes web", "Git / GitHub"],
   },
   {
     title: "Web Academy - UFAM/ICOMP",
